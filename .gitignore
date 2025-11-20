@@ -1,0 +1,40 @@
+# =====================
+# Entornos virtuales
+# =====================
+venv/
+.env/
+.venv/
+env/
+
+# =====================
+# Python cache / compilados
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =====================
+# Config de editores/IDE
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# Jupyter / Colab
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Archivos de sistema
+# =====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================
+# Logs y temporales
+# =====================
+*.log
+*.tmp
+*.swp
